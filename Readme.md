@@ -1,5 +1,7 @@
 [![License](https://img.shields.io/badge/License-GNU%20AGPL%20V3-green.svg?style=flat)](https://www.gnu.org/licenses/agpl-3.0.en.html)
 
+> **Rassvet Office — community fork.** This repository is a fork of ONLYOFFICE web-apps, rebranded and restyled as **Rassvet Office** with the palette from [rassvet.xyz](https://rassvet.xyz). Upstream code remains Copyright (C) Ascensio System SIA and is distributed under **AGPL-3.0-only**; see [LICENSE](LICENSE). This fork is not affiliated with or endorsed by Ascensio System SIA. See [RASSVET.md](RASSVET.md) for fork-specific notes.
+
 <h1 > ONLYOFFICE web-apps</h1>
 
 ## 💡 Overview
